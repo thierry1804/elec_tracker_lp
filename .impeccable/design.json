@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-01T00:00:00Z",
+  "title": "Design System: ElecTracker Landing",
+  "extensions": {
+    "colorMeta": {
+      "ground-navy": { "role": "neutral", "displayName": "Bleu nuit", "canonical": "#0e1630", "tonalRamp": ["#050914", "#0a1124", "#0e1630", "#233058", "#3d4b7c", "#6a77a3", "#9aa4c6", "#d3d8e8"] },
+      "card-ink": { "role": "neutral", "displayName": "Encre de carte", "canonical": "#14213d", "tonalRamp": ["#080e1c", "#0e1830", "#14213d", "#2c3d62", "#4a5c85", "#7a89ab", "#abb5cd", "#dce1ec"] },
+      "card-amber": { "role": "primary", "displayName": "Ambre de carte", "canonical": "#f4b53f", "tonalRamp": ["#4a3004", "#7a5008", "#a97410", "#d29a26", "#f4b53f", "#f7c76b", "#fadb9d", "#fdf0d4"] },
+      "card-paper": { "role": "neutral", "displayName": "Papier de carte", "canonical": "#f1f3f6", "tonalRamp": ["#585c66", "#7b808c", "#9ea3ae", "#bec2ca", "#d6d9df", "#e4e7eb", "#f1f3f6", "#fafbfc"] },
+      "signal-red": { "role": "secondary", "displayName": "Rouge de signal", "canonical": "#c4402b", "tonalRamp": ["#3b0f08", "#661a0f", "#8f2212", "#c4402b", "#d9664f", "#e68c78", "#f0b5a8", "#f9ddd7"] },
+      "scratch-silver-dark": { "role": "neutral", "displayName": "Argent a gratter", "canonical": "#aeb4bd", "tonalRamp": ["#2e3238", "#4a4f57", "#686e78", "#8a909a", "#aeb4bd", "#c8ccd3", "#e6e8ec", "#f5f6f8"] }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "H1 en capitales Big Shoulders 900." },
+      "denomination": { "displayName": "Denomination", "purpose": "Chiffres cles (jours, credit, prix) colles a leur unite." },
+      "button": { "displayName": "Bouton poster", "purpose": "Action principale a l'echelle d'un titre." },
+      "body": { "displayName": "Corps", "purpose": "Barlow 400/600, chiffres tabulaires." }
+    },
+    "shadows": [
+      { "name": "card-resting", "value": "0 26px 44px -22px rgba(0,0,0,0.65), inset 0 0 0 1px rgba(255,255,255,0.28)", "purpose": "Cartes et stubs poses sur le fond." },
+      { "name": "poster-button", "value": "0 16px 30px -14px rgba(0,0,0,0.7)", "purpose": "Bouton principal; survol 0 22px 36px -14px rgba(0,0,0,0.8)." },
+      { "name": "notch-inner", "value": "inset 0 3px 5px -3px rgba(0,0,0,0.5)", "purpose": "Encoches de perforation." }
+    ],
+    "motion": [
+      { "name": "ease", "value": "cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "Balayage du panneau (1s), survol du bouton (0.25s), signe plus des questions (0.3s). Desactive sous prefers-reduced-motion." }
+    ],
+    "breakpoints": [
+      { "name": "tablet", "value": "720px" },
+      { "name": "desktop", "value": "980px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Poster Button",
+      "kind": "button",
+      "refersTo": "button-poster",
+      "description": "Action principale a l'echelle d'un titre.",
+      "html": "<a class=\"ds-cta\" href=\"#\">Ouvrir ElecTracker</a>",
+      "css": ".ds-cta { display:flex; align-items:center; justify-content:center; min-height:4.4rem; padding:0 1.25rem; border-radius:16px; background:#f4b53f; color:#14213d; text-decoration:none; font:900 2.4rem/1 'Big Shoulders Display','Arial Narrow',sans-serif; text-transform:uppercase; letter-spacing:0.02em; box-shadow:0 16px 30px -14px rgba(0,0,0,0.7); transition:transform .25s cubic-bezier(0.16,1,0.3,1), box-shadow .25s cubic-bezier(0.16,1,0.3,1); } .ds-cta:hover { transform:translateY(-2px); box-shadow:0 22px 36px -14px rgba(0,0,0,0.8); } .ds-cta:focus-visible { outline:3px solid #f4b53f; outline-offset:3px; }"
+    },
+    {
+      "name": "Header Button",
+      "kind": "button",
+      "refersTo": "button-header",
+      "description": "Lien d'en-tete a contour ambre.",
+      "html": "<a class=\"ds-bar-cta\" href=\"#\">Ouvrir</a>",
+      "css": ".ds-bar-cta { display:inline-flex; align-items:center; min-height:44px; padding:0 1rem; border:2px solid #f4b53f; border-radius:10px; color:#f4b53f; font:600 1rem 'Barlow',system-ui,sans-serif; text-decoration:none; } .ds-bar-cta:hover { background:#f4b53f; color:#14213d; } .ds-bar-cta:focus-visible { outline:3px solid #f4b53f; outline-offset:3px; }"
+    },
+    {
+      "name": "Tier Button",
+      "kind": "button",
+      "refersTo": "button-tier",
+      "description": "Bouton de palier, encre sur carte ambre; variante discrete en contour.",
+      "html": "<a class=\"ds-tier-cta\" href=\"#\">Passer au premium</a>",
+      "css": ".ds-tier-cta { display:flex; align-items:center; justify-content:center; min-height:3.4rem; padding:0 1rem; border-radius:12px; background:#14213d; color:#f4b53f; font:900 1.55rem/1 'Big Shoulders Display','Arial Narrow',sans-serif; text-transform:uppercase; letter-spacing:0.02em; text-decoration:none; } .ds-tier-cta:hover { filter:brightness(1.2); } .ds-tier-cta:focus-visible { outline:3px solid #14213d; outline-offset:3px; }"
+    },
+    {
+      "name": "Recharge Card",
+      "kind": "card",
+      "refersTo": "card-amber",
+      "description": "Carte ambre avec denomination, ligne de detail et tendance.",
+      "html": "<article class=\"ds-card\"><p class=\"ds-denom\"><span class=\"ds-num\">7</span><span class=\"ds-unit\">jours restants</span></p><p class=\"ds-line\">12 400 Ar de credit</p></article>",
+      "css": ".ds-card { position:relative; max-width:380px; padding:1.25rem; border-radius:18px; background:#f4b53f; color:#14213d; box-shadow:0 26px 44px -22px rgba(0,0,0,0.65), inset 0 0 0 1px rgba(255,255,255,0.28); font:400 1.0625rem/1.55 'Barlow',system-ui,sans-serif; } .ds-denom { display:flex; align-items:flex-end; gap:0.7rem; margin:0; } .ds-num { font:900 5.4rem/0.78 'Big Shoulders Display','Arial Narrow',sans-serif; } .ds-unit { font:800 1.9rem/0.95 'Big Shoulders Display','Arial Narrow',sans-serif; text-transform:uppercase; } .ds-line { margin:0.5rem 0 0; font-weight:600; }"
+    },
+    {
+      "name": "Perforation",
+      "kind": "custom",
+      "refersTo": "card-paper",
+      "description": "Ligne pointillee avec encoches rondes aux deux bords de la carte.",
+      "html": "<div class=\"ds-sheet\"><div class=\"ds-card-paper\"><p>Haut de la carte</p><div class=\"ds-perf\"></div><p>Bas de la carte</p></div></div>",
+      "css": ".ds-sheet { padding:1.5rem; background:#0e1630; } .ds-card-paper { --pad:1.25rem; position:relative; padding:var(--pad); border-radius:18px; background:#f1f3f6; color:#14213d; box-shadow:0 26px 44px -22px rgba(0,0,0,0.65); } .ds-perf { position:relative; margin:1rem 0; border-top:2px dashed rgba(20,33,61,0.38); } .ds-perf::before, .ds-perf::after { content:''; position:absolute; top:-14px; width:26px; height:26px; border-radius:50%; background:#0e1630; box-shadow:inset 0 3px 5px -3px rgba(0,0,0,0.5); } .ds-perf::before { left:calc(var(--pad) * -1 - 13px); } .ds-perf::after { right:calc(var(--pad) * -1 - 13px); }"
+    },
+    {
+      "name": "Scratch Panel",
+      "kind": "custom",
+      "refersTo": "scratch-panel",
+      "description": "Panneau argent a gratter: la case cochee balaie le clip-path et revele le texte.",
+      "html": "<div class=\"ds-scratch-wrap\"><input class=\"ds-scratch-input\" type=\"checkbox\" id=\"ds-s\"><label class=\"ds-scratch\" for=\"ds-s\"><span class=\"ds-under\">Jeudi, pensez a recharger</span><span class=\"ds-top\">Grattez pour voir</span></label></div>",
+      "css": ".ds-scratch-wrap { position:relative; max-width:340px; padding:1rem; background:#f4b53f; border-radius:18px; color:#14213d; } .ds-scratch-input { position:absolute; opacity:0; pointer-events:none; } .ds-scratch { position:relative; display:block; min-height:3.6rem; } .ds-under { display:grid; place-items:center; min-height:3.6rem; font:800 1.7rem/1 'Big Shoulders Display','Arial Narrow',sans-serif; text-transform:uppercase; text-align:center; } .ds-top { position:absolute; inset:0; display:grid; place-items:center; padding:0.4rem; cursor:pointer; border-radius:10px; font:800 1.5rem/1.05 'Big Shoulders Display','Arial Narrow',sans-serif; color:#2f3748; background:linear-gradient(135deg,#e6e8ec 0%,#aeb4bd 46%,#d6dae0 62%,#98a0ab 100%); box-shadow:inset 0 0 0 1px rgba(20,33,61,0.22), inset 0 8px 14px -8px rgba(255,255,255,0.7); clip-path:polygon(0 0,100% 0,100% 100%,0 100%); transition:clip-path 1s cubic-bezier(0.16,1,0.3,1); } .ds-scratch-input:checked ~ .ds-scratch .ds-top { clip-path:polygon(100% 0,100% 0,100% 100%,100% 100%); pointer-events:none; } .ds-scratch-input:focus-visible ~ .ds-scratch .ds-top { outline:3px solid #14213d; outline-offset:3px; }"
+    },
+    {
+      "name": "Stamp",
+      "kind": "custom",
+      "refersTo": "stamp",
+      "description": "Tampon rouge incline pose en haut d'un palier.",
+      "html": "<span class=\"ds-stamp\">Premium</span>",
+      "css": ".ds-stamp { display:inline-block; padding:0.2rem 0.7rem; border:2px solid #c4402b; border-radius:6px; background:#f1f3f6; color:#c4402b; font:900 1.15rem/1 'Big Shoulders Display','Arial Narrow',sans-serif; text-transform:uppercase; letter-spacing:0.05em; transform:rotate(-4deg); }"
+    },
+    {
+      "name": "Tier Card",
+      "kind": "card",
+      "refersTo": "card-amber",
+      "description": "Palier premium: nom, prix en denomination, liste a puces carrees, perforation, bouton.",
+      "html": "<article class=\"ds-tier\"><h3 class=\"ds-tier-name\">Un mois</h3><p class=\"ds-tier-price\"><span class=\"ds-tier-num\">4 000</span><span class=\"ds-tier-cur\">Ar</span></p><ul class=\"ds-tier-list\"><li>Compteurs illimites</li><li>Lectures IA illimitees</li></ul><a class=\"ds-tier-btn\" href=\"#\">Passer au premium</a></article>",
+      "css": ".ds-tier { --pad:1.25rem; position:relative; display:flex; flex-direction:column; gap:0.3rem; max-width:340px; padding:var(--pad); border-radius:18px; background:#f4b53f; color:#14213d; font:400 1.0625rem/1.55 'Barlow',system-ui,sans-serif; box-shadow:0 26px 44px -22px rgba(0,0,0,0.65); } .ds-tier-name { margin:0; font:900 1.9rem/1 'Big Shoulders Display','Arial Narrow',sans-serif; text-transform:uppercase; } .ds-tier-price { display:flex; align-items:baseline; gap:0.4rem; margin:0.4rem 0 0; } .ds-tier-num { font:900 3.8rem/0.85 'Big Shoulders Display','Arial Narrow',sans-serif; } .ds-tier-cur { font:800 1.7rem/1 'Big Shoulders Display','Arial Narrow',sans-serif; text-transform:uppercase; } .ds-tier-list { list-style:none; margin:0.6rem 0 1rem; padding:0.9rem 0 1.1rem; display:grid; gap:0.35rem; border-bottom:2px dashed rgba(20,33,61,0.38); } .ds-tier-list li { position:relative; padding-left:1.15rem; } .ds-tier-list li::before { content:''; position:absolute; left:0; top:0.62em; width:0.5rem; height:0.5rem; border-radius:1px; background:#14213d; } .ds-tier-btn { display:flex; align-items:center; justify-content:center; min-height:3.4rem; border-radius:12px; background:#14213d; color:#f4b53f; font:900 1.55rem/1 'Big Shoulders Display','Arial Narrow',sans-serif; text-transform:uppercase; text-decoration:none; }"
+    },
+    {
+      "name": "Payment Ticket",
+      "kind": "card",
+      "refersTo": "card-paper",
+      "description": "Etape de paiement: grand numero rouge profond, titre, texte.",
+      "html": "<article class=\"ds-ticket\"><span class=\"ds-pay-n\">1</span><h3 class=\"ds-ticket-title\">Envoyez le montant</h3><p>Par Mobile Money.</p></article>",
+      "css": ".ds-ticket { display:grid; gap:0.4rem; max-width:300px; padding:1.25rem; border-radius:18px; background:#f1f3f6; color:#14213d; font:400 1.0625rem/1.55 'Barlow',system-ui,sans-serif; box-shadow:0 26px 44px -22px rgba(0,0,0,0.65); } .ds-ticket p { margin:0; color:#2f3b57; } .ds-pay-n { font:900 3.6rem/0.8 'Big Shoulders Display','Arial Narrow',sans-serif; color:#8f2212; } .ds-ticket-title { margin:0; font:900 1.6rem/1 'Big Shoulders Display','Arial Narrow',sans-serif; text-transform:uppercase; }"
+    },
+    {
+      "name": "FAQ Item",
+      "kind": "custom",
+      "refersTo": "card-paper",
+      "description": "Question depliable, filet pointille et plus ambre qui tourne a l'ouverture; le titre de section est collant sur desktop.",
+      "html": "<details class=\"ds-faq\"><summary>Que se passe-t-il a la fin du premium ?</summary><p>Le compte repasse en gratuit, rien n'est supprime.</p></details>",
+      "css": ".ds-faq { max-width:46rem; border-bottom:2px dashed rgba(241,243,248,0.16); color:#f1f3f8; font:400 1.0625rem/1.55 'Barlow',system-ui,sans-serif; } .ds-faq summary { display:flex; align-items:center; justify-content:space-between; gap:1rem; min-height:3.6rem; padding:0.6rem 0; cursor:pointer; font-weight:600; font-size:1.15rem; list-style:none; } .ds-faq summary::-webkit-details-marker { display:none; } .ds-faq summary::after { content:''; flex:none; width:1.1rem; height:1.1rem; background:linear-gradient(#f4b53f,#f4b53f) center/100% 3px no-repeat, linear-gradient(#f4b53f,#f4b53f) center/3px 100% no-repeat; transition:transform .3s cubic-bezier(0.16,1,0.3,1); } .ds-faq[open] summary::after { transform:rotate(45deg); } .ds-faq p { margin:0; padding:0 0 1.2rem; color:#aab3cf; } .ds-faq summary:focus-visible { outline:3px solid #f4b53f; outline-offset:3px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "La carte de recharge",
+    "overview": "La page est une planche de cartes de recharge prépayées posées sur un fond bleu nuit. La pièce sombre fait des cartes les seuls objets lumineux : ambre pour ce qui s'active, blanc cassé pour ce qui se lit, argent pour ce qui se gratte. Chaque chiffre important se présente comme une dénomination imprimée en grosses capitales étroites, avec sa tendance à côté.\n\nLa densité est franche : peu d'éléments, très grands, une seule action par écran, des blocs séparés par un filet fin plutôt que par des cadres. Aucune icône ni capture d'écran : le produit est dessiné. Le ton est domestique et utilitaire, pas SaaS.",
+    "keyCharacteristics": [
+      "Fond bleu nuit uni, cartes claires en relief, une seule teinte d'accent (ambre).",
+      "Dénominations et titres en Big Shoulders Display 900, capitales; texte en Barlow.",
+      "Perforation en pointillés et encoches rondes aux deux bords des cartes.",
+      "Un seul moment animé : le panneau à gratter (clip-path, 1 s).",
+      "Bouton principal à l'échelle d'un titre."
+    ],
+    "rules": [
+      { "name": "The Lit Cards Rule", "body": "Le fond reste sombre et uni; toute information importante vit sur une carte claire. Pas de texte long en clair sur fond sombre autre que Brume.", "section": "colors" },
+      { "name": "The Red Is Signal Rule", "body": "Le rouge marque un seul fait par endroit (décimale, tampon, limite, numéro d'étape). Jamais en fond ni sur un bouton.", "section": "colors" },
+      { "name": "The Denomination Rule", "body": "Un chiffre qui compte (jours, crédit, prix) est en Big Shoulders 900, gros, collé à son unité en 800.", "section": "typography" },
+      { "name": "The Resting Card Rule", "body": "Les ombres sont floues et sans décalage horizontal; seul le bouton poster réagit à l'état (survol).", "section": "elevation" }
+    ],
+    "dos": [
+      "Do garder le fond bleu nuit uni (#0e1630) et poser l'information sur des cartes claires.",
+      "Do réserver l'ambre (#f4b53f) aux actions, cartes premium et à l'anneau de focus.",
+      "Do donner à chaque chiffre clé sa tendance ou son unité et le composer en Big Shoulders 900.",
+      "Do dessiner le produit (carte, compteur, courbes) plutôt que le photographier ou en faire une maquette de téléphone.",
+      "Do couper les cartes avec une perforation pointillée et des encoches de la couleur du fond.",
+      "Do garder le bouton principal à l'échelle d'un titre, un par écran."
+    ],
+    "donts": [
+      "Don't utiliser le rouge en fond ou sur un bouton.",
+      "Don't composer une grille de cartes icône, titre, texte, ni une bande de métriques.",
+      "Don't charger une police ou une ressource externe : tout est auto-hébergé (CSP stricte).",
+      "Don't changer la couleur des encoches sans changer le fond de page : elles doivent le suivre.",
+      "Don't ajouter d'autre animation que le balayage du panneau et les transitions d'état."
+    ]
+  }
+}

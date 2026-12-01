@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ElecTracker — Sachez quand recharger votre compteur JIRAMA</title>
+    <meta name="description" content="Suivez votre compteur d’électricité prépayé ou postpayé à Madagascar : solde, jours restants, dépenses en Ar et alertes. Gratuit, fonctionne hors ligne." />
+    <meta property="og:title" content="ElecTracker — Sachez quand recharger, et pourquoi la facture bouge" />
+    <meta property="og:description" content="Relevés, recharges et prévisions pour votre compteur d’électricité. Gratuit pour un compteur." />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#1a1812" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23e8b44a' d='M13.5 2 5 13.5h5.5L9.5 22 19 9.5h-5.8z'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="landing.css" />
+  </head>
+  <body>
+    <header class="top">
+      <a class="logo" href="#" aria-label="ElecTracker, accueil"><span class="logo-mark" aria-hidden="true">⚡</span> ElecTracker</a>
+      <nav aria-label="Principal">
+        <a href="#fonctions">Fonctions</a>
+        <a href="#tarifs">Tarifs</a>
+        <a href="#questions">Questions</a>
+        <a class="btn btn--small" href="https://electracker.haythi.mg">Ouvrir l’app</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-text">
+          <h1>Sachez quand recharger, et pourquoi la facture bouge.</h1>
+          <p class="lead">
+            ElecTracker suit votre compteur d’électricité, prépayé ou postpayé : il vous dit combien il vous reste, pour combien de
+            jours, et ce que vous dépensez vraiment. Pensé pour le téléphone, utilisable sans réseau.
+          </p>
+          <div class="cta">
+            <a class="btn" href="https://electracker.haythi.mg">Commencer gratuitement</a>
+            <a class="btn btn--ghost" href="#fonctions">Voir comment ça marche</a>
+          </div>
+          <p class="note">Connexion avec votre compte Google. Aucune carte bancaire.</p>
+        </div>
+
+        <figure class="hero-art" aria-label="Aperçu : un compteur qui affiche 7 jours restants">
+          <svg viewBox="0 0 360 300" role="img" aria-labelledby="art-title">
+            <title id="art-title">Un compteur affichant 04827,3 kWh et une jauge indiquant 7 jours restants</title>
+            <path class="wire" d="M0 60 Q45 85 90 60 T180 60 T270 60 T360 60" />
+            <path class="wire" d="M0 76 Q45 101 90 76 T180 76 T270 76 T360 76" />
+            <g class="pylon"><path d="M36 54 22 250 M36 54 50 250 M28 130 H44 M31 92 H41 M36 54 V44 M26 54 H46" /></g>
+            <g class="pylon"><path d="M324 54 310 250 M324 54 338 250 M316 130 H332 M319 92 H329 M324 54 V44 M314 54 H334" /></g>
+            <rect class="meter" x="82" y="86" width="196" height="170" rx="18" />
+            <rect class="screen" x="102" y="108" width="156" height="46" rx="8" />
+            <text class="digits" x="180" y="140" text-anchor="middle">04827<tspan class="dec">3</tspan></text>
+            <text class="unit" x="246" y="124" text-anchor="end">kWh</text>
+            <path class="gauge-bg" d="M130 226 A50 50 0 0 1 230 226" />
+            <path class="gauge" d="M130 226 A50 50 0 0 1 192 178" />
+            <text class="days" x="180" y="222" text-anchor="middle">7 j</text>
+          </svg>
+          <figcaption>Le solde, les jours restants et l’alerte, en une ouverture.</figcaption>
+        </figure>
+      </section>
+
+      <section id="fonctions" class="section">
+        <h2>Ce que fait ElecTracker</h2>
+        <ul class="features">
+          <li>
+            <h3>Le solde, tout de suite</h3>
+            <p>Crédit restant en kWh et en Ar, estimation du nombre de jours avant épuisement, avec une mention claire quand la prévision est peu fiable.</p>
+          </li>
+          <li>
+            <h3>Prépayé et postpayé</h3>
+            <p>Saisissez vos recharges ou vos index. L’application adapte ses calculs et vous prévient si le type du compteur semble incohérent.</p>
+          </li>
+          <li>
+            <h3>Lecture par photo</h3>
+            <p>Prenez le compteur en photo : l’index est lu pour vous, sur votre téléphone. Vous vérifiez avant d’enregistrer.</p>
+          </li>
+          <li>
+            <h3>Des alertes utiles</h3>
+            <p>Crédit bientôt épuisé, relevé trop ancien, type de compteur incohérent. Le plus urgent d’abord, le reste à portée de main.</p>
+          </li>
+          <li>
+            <h3>Partout, même hors ligne</h3>
+            <p>Vos saisies sont gardées sur l’appareil puis envoyées dès que le réseau revient. Vos compteurs vous suivent d’un téléphone à l’autre.</p>
+          </li>
+          <li>
+            <h3>Vos données restent à vous</h3>
+            <p>Chaque compte ne voit que ses propres données. Export CSV et PDF quand vous voulez.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="section steps-section">
+        <h2>En trois gestes</h2>
+        <ol class="steps">
+          <li><strong>Connectez-vous</strong> avec Google, sans mot de passe à retenir.</li>
+          <li><strong>Notez</strong> votre compteur : une photo, ou l’index tapé en quelques secondes.</li>
+          <li><strong>Décidez</strong> : l’application vous dit quand recharger et combien vous coûte chaque mois.</li>
+        </ol>
+      </section>
+
+      <section id="tarifs" class="section">
+        <h2>Tarifs</h2>
+        <p class="section-lead">Le suivi de base est gratuit. Le premium s’adresse à ceux qui gèrent plusieurs compteurs.</p>
+        <div class="plans">
+          <article class="plan">
+            <h3>Gratuit</h3>
+            <p class="price">0 Ar</p>
+            <ul>
+              <li>1 compteur, prépayé ou postpayé</li>
+              <li>Relevés, achats, alertes et prévisions</li>
+              <li>Lecture du compteur par photo sur l’appareil</li>
+              <li>5 lectures par IA par mois</li>
+              <li>Synchronisation et export de vos données</li>
+            </ul>
+            <a class="btn btn--ghost" href="https://electracker.haythi.mg">Commencer</a>
+          </article>
+          <article class="plan plan--featured">
+            <h3>Premium</h3>
+            <p class="price">4 000 Ar <span>/ mois</span></p>
+            <p class="price-sub">ou 40 000 Ar pour 12 mois</p>
+            <ul>
+              <li>Tout le plan gratuit</li>
+              <li>Compteurs illimités : maison, bureau, local loué</li>
+              <li>Lectures par IA illimitées</li>
+              <li>Soutien direct au développement de l’application</li>
+            </ul>
+            <a class="btn" href="https://electracker.haythi.mg">Passer au premium</a>
+          </article>
+        </div>
+        <p class="note">Paiement par MVola, Orange Money ou Airtel Money. Vous envoyez le montant, indiquez la référence de la transaction dans l’application, et votre premium est activé dès confirmation.</p>
+      </section>
+
+      <section id="questions" class="section faq">
+        <h2>Questions fréquentes</h2>
+        <details>
+          <summary>Mon compteur est-il compatible ?</summary>
+          <p>ElecTracker suit n’importe quel compteur d’électricité à partir de ses index ou de vos recharges : prépayé (le crédit baisse) ou postpayé (l’index monte). Il ne se branche pas sur le compteur lui-même.</p>
+        </details>
+        <details>
+          <summary>Et si je n’ai pas de connexion ?</summary>
+          <p>L’application fonctionne hors ligne. Vos saisies sont enregistrées sur l’appareil et envoyées automatiquement au retour du réseau.</p>
+        </details>
+        <details>
+          <summary>Que se passe-t-il si mon premium se termine ?</summary>
+          <p>Vous repassez au plan gratuit. Aucune donnée n’est supprimée : vous gardez l’accès à vos compteurs existants, mais vous ne pouvez plus en ajouter.</p>
+        </details>
+        <details>
+          <summary>Comment payer sans carte bancaire ?</summary>
+          <p>Par Mobile Money. Dans l’application, onglet Abonnement, vous voyez le montant et le numéro à utiliser, puis vous saisissez la référence reçue par SMS.</p>
+        </details>
+        <details>
+          <summary>Qui voit mes données ?</summary>
+          <p>Vous seul. Nous lisons uniquement votre adresse e-mail Google pour vous identifier, et les données d’un compte ne sont jamais partagées avec un autre.</p>
+        </details>
+      </section>
+
+      <section class="final">
+        <h2>Ne soyez plus surpris par le crédit qui tombe à zéro.</h2>
+        <a class="btn" href="https://electracker.haythi.mg">Ouvrir ElecTracker</a>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <span>© 2026 ElecTracker</span>
+      <a href="https://electracker.haythi.mg">Ouvrir l’application</a>
+    </footer>
+  </body>
+</html>

@@ -166,8 +166,8 @@ h2 { font: 900 clamp(2.1rem, 7vw, 3.3rem)/0.98 var(--display); text-transform: u
 .s-note { font: 600 12px var(--body); fill: var(--ink); }
 
 /* ───── 4. Au dos de la carte ───── */
-.back { padding: 2.5rem 0; }
-.back-card { display: grid; gap: 0.2rem; max-width: 46rem; }
+.back { padding: 0.5rem 0 2.5rem; }
+.back-card { display: grid; gap: 0.2rem; }
 .back-title { font-size: clamp(1.9rem, 6vw, 2.6rem); margin-bottom: 0.6rem; }
 .terms { display: grid; }
 .terms > div { display: grid; gap: 0.2rem; padding: 0.9rem 0 0.9rem; }
@@ -227,6 +227,21 @@ h2 { font: 900 clamp(2.1rem, 7vw, 3.3rem)/0.98 var(--display); text-transform: u
 
 /* ───── Grands écrans ───── */
 @media (min-width: 720px) {
+  .back-card { padding: 1.8rem var(--pad) 1.4rem; gap: 0; }
+  .back-title { margin-bottom: 1.4rem; }
+  /* Une seule perforation pleine largeur, puis trois colonnes séparées par un pointillé vertical */
+  .terms { grid-template-columns: repeat(3, minmax(0, 1fr)); position: relative; border-top: 2px dashed rgba(20, 33, 61, 0.38); padding-top: 1.4rem; }
+  .terms::before, .terms::after { content: ''; position: absolute; top: -14px; width: 26px; height: 26px; border-radius: 50%; background: var(--ground); box-shadow: inset 0 3px 5px -3px rgba(0, 0, 0, 0.5); }
+  .terms::before { left: calc(var(--pad) * -1 - 13px); }
+  .terms::after { right: calc(var(--pad) * -1 - 13px); }
+  .terms > div.perf { border-top: 0; padding: 0.4rem 1.6rem 0.2rem; gap: 0.5rem; align-content: start; }
+  .terms > div.perf::before, .terms > div.perf::after { display: none; }
+  .terms > div.perf:first-child { padding-left: 0; }
+  .terms > div.perf:last-child { padding-right: 0; }
+  .terms > div.perf + div.perf { border-left: 2px dashed rgba(20, 33, 61, 0.38); }
+  .terms dt { font-size: 1.8rem; }
+  .terms dd { font-size: 1.05rem; }
+  .serial--back { margin-top: 1.6rem; }
   .meter-art { width: min(100%, 400px); }
   .tier-num { font-size: 4.4rem; }
   .bar-link.bar-link--more { display: inline; }
